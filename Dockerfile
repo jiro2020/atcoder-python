@@ -1,4 +1,4 @@
-FROM python:3.10.1-bullseye
+FROM python:3.10.1
 
 WORKDIR /home/dev/problems
 
